@@ -1,0 +1,20 @@
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+
+# Entorno virtual
+minipro5/
+env/
+venv/
+*.env
+
+# Logs
+logs/
+*.log
+
+# Modelos temporales o pesados
+*.pkl
+
+# Mac / System
+.DS_Store
+Thumbs.db
